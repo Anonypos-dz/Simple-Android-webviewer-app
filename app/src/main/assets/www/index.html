@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebView App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>My WebView App</h1></header>
+
+  <main>
+    <section class="card">
+      <h2>Counter</h2>
+      <p class="big" id="count">0</p>
+      <button id="inc">Add one</button>
+      <button id="reset" class="secondary">Reset</button>
+      <p class="hint">Saved with localStorage, so it survives restarts.</p>
+    </section>
+
+    <section class="card">
+      <h2>Native bridge</h2>
+      <button id="toast">Show Android toast</button>
+      <button id="info" class="secondary">Get device info</button>
+      <p id="out" class="hint"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
